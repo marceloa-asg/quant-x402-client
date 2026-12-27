@@ -1,0 +1,25 @@
+{
+  "base_net_liq_usd": 30000.0,
+  "equity_floors_usd": [
+    {
+      "label": "PDT Floor",
+      "floor_usd": 25000.0
+    }
+  ],
+  "shock_pcts": [-5.0, -3.0, -2.0, -1.0, 2.0],
+  "positions": [
+    {
+      "symbol": "SPY",
+      "strategy_type": "put_credit_spread",
+      "quantity": 2,
+      "spot": 595.0,
+      "short_strike": 575.0,
+      "long_strike": 570.0,
+      "bias": "bullish",
+      "delta": 14.0,
+      "gamma": -0.8,
+      "max_profit_remaining_usd": 250.0,
+      "max_loss_remaining_usd": 750.0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "structure": "put_credit_spread",
+  "spot": 595.0,
+  "short_strike": 575.0,
+  "long_strike": 570.0,
+  "dte": 30,
+  "implied_volatility": 0.18,
+  "entry_price_per_share": 1.25,
+  "contracts": 1,
+  "risk_free_rate": 0.04,
+  "num_paths": 2000,
+  "seed": 42
+}

@@ -1,0 +1,21 @@
+{
+  "volatility": {
+    "vix9d": 14.2,
+    "vix": 15.8,
+    "vix3m": 18.1
+  },
+  "macro_events": [
+    {
+      "label": "FOMC Next Decision",
+      "event_type": "rates",
+      "open_interest": 25000.0,
+      "outcome_probabilities": [0.9, 0.1]
+    }
+  ],
+  "yield_curve": {
+    "y3m": 4.35,
+    "y2y": 4.1,
+    "y10y": 4.45,
+    "y30y": 4.68
+  }
+}
